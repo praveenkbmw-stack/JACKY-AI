@@ -1,0 +1,17 @@
+{
+  "name": "JACKY AI - Personal Assistant",
+  "short_name": "JACKY",
+  "description": "JACKY: an emerald-themed multilingual AI and language-learning assistant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07120c",
+  "theme_color": "#07120c",
+  "icons": [
+    {
+      "src": "/assets/jacky.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

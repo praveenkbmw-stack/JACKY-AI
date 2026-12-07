@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07140d">
+  <meta name="description" content="JACKY is your multilingual personal AI assistant.">
+  <title>JACKY — Personal AI</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/jacky.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="JACKY home"><span class="brand-icon">J</span><span class="brand-name">jacky<span class="brand-dot">.</span><small>PERSONAL AI</small></span></a>
+    <div class="top-actions"><span class="connection"><i></i><span id="connectionText">READY</span></span><button class="icon-btn" id="installBtn" title="Install JACKY" aria-label="Install JACKY" hidden>↓</button><button class="icon-btn" id="clearBtn" title="Clear conversation" aria-label="Clear conversation">⌫</button></div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-heading">WORKSPACE</div>
+      <button class="new-chat" id="newChatBtn"><span>＋</span> New chat</button>
+      <div class="sidebar-heading recent-heading">RECENT</div>
+      <div id="recentList" class="recent-list"><p class="empty-recent">Your recent chats appear here.</p></div>
+      <div class="sidebar-bottom">
+        <div class="profile-card"><div class="avatar">J</div><div><strong>JACKY AI</strong><small>Multilingual assistant</small></div><span class="profile-status"></span></div>
+        <p class="privacy-note">Chats stay in this browser. Don't enter passwords or private keys.</p>
+      </div>
+    </aside>
+    <section class="chat-area">
+      <div class="welcome" id="welcome">
+        <div class="welcome-mark"><span>J</span><i></i></div>
+        <p class="eyebrow">YOUR PERSONAL AI ASSISTANT</p>
+        <h1>What can I help<br><span>you with?</span></h1>
+        <p class="welcome-copy">A multilingual learning partner with its own voice.</p>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Explain artificial intelligence in simple words."><span>✳</span><b>Explore ideas</b><small>Understand AI in simple words</small></button>
+          <button class="suggestion" data-prompt="/learn Help me learn a language from beginner level. Teach me useful words, pronunciation, grammar and short practice exercises."><span>文</span><b>Language tutor</b><small>Learn English, Tamil or Hindi</small></button>
+          <button class="suggestion" data-prompt="Help me write a professional email."><span>↗</span><b>Write something</b><small>Draft a professional email</small></button>
+          <button class="suggestion" data-prompt="Give me a beginner-friendly web development roadmap."><span>⌘</span><b>Build something</b><small>Web development roadmap</small></button>
+        </div>
+      </div>
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <div class="composer-wrap">
+        <div class="composer">
+          <textarea id="messageInput" rows="1" maxlength="6000" placeholder="Message JACKY..." aria-label="Message JACKY"></textarea>
+          <div class="composer-bottom">
+            <div class="composer-tools">
+              <button class="tool-btn" id="micBtn" title="Speak a message" aria-label="Speak a message">🎙 <span>Voice</span></button>
+              <button class="tool-btn stop-voice-btn" id="stopVoiceBtn" title="Stop spoken reply" aria-label="Stop spoken reply">■ <span>Stop voice</span></button>
+              <select id="voiceLanguage" aria-label="Voice recognition language" title="Voice language"><option value="en-IN">English</option><option value="ta-IN">தமிழ்</option><option value="hi-IN">हिन्दी</option></select>
+              <label class="speak-toggle"><input type="checkbox" id="speakToggle"><span>Read replies</span></label>
+            </div>
+            <button class="send-btn" id="sendBtn" aria-label="Send message"><span>↑</span></button>
+          </div>
+        </div>
+        <p class="disclaimer">Try /friend for casual chat, /normal to switch back, or /learn to practise a language.</p>
+      </div>
+    </section>
+    <aside class="details-panel">
+      <div class="details-title">ASSISTANT</div>
+      <div class="mini-profile"><div class="mini-avatar">J</div><h2>JACKY</h2><p>Your multilingual learning partner</p></div>
+      <div class="detail-divider"></div>
+      <div class="detail-row"><span>LANGUAGES</span><b>EN · TA · HI</b></div>
+      <div class="detail-row"><span>MODE</span><b>LEARNING + AI</b></div>
+      <div class="detail-row"><span>MEMORY</span><b>LOCAL CHAT HISTORY</b></div>
+      <div class="detail-divider"></div>
+      <div class="details-title">PREFERENCES</div>
+      <label class="preference"><span>Speak answers aloud</span><input type="checkbox" id="panelSpeak"><i></i></label>
+      <label class="preference"><span>Response language</span><select id="responseLanguage"><option value="auto">Automatic</option><option value="English">English</option><option value="Tamil">தமிழ்</option><option value="Hindi">हिन्दी</option></select></label>
+      <p class="side-note">Voice support varies by browser and device. AI chat needs a server API key.</p>
+      <div class="sidebar-footer">JACKY AI <span>VERSION 1.0</span></div>
+    </aside>
+  </main>
+</div>
+<script src="/app.js" defer></script>
+</body>
+</html>
